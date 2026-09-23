@@ -148,3 +148,6 @@
 ## Contributing
 
 Found a great project that's missing? Open an issue with the repo link and a one-line description of why it belongs here.
+
+## ☕ Support my work
+If this project was useful, you can support it with Bitcoin: `bc1q6q75k8zjxvw7w02lmdprpy6xx6qk4lzz2rmvay`
