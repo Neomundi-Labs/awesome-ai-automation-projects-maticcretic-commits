@@ -1,5 +1,10 @@
 # Awesome AI Automation Projects
 
+[![GitHub stars](https://img.shields.io/github/stars/maticcretic-commits/awesome-ai-automation-projects?style=social)](https://github.com/maticcretic-commits/awesome-ai-automation-projects/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/maticcretic-commits/awesome-ai-automation-projects)](https://github.com/maticcretic-commits/awesome-ai-automation-projects/commits/main)
+[![Cost: Free](https://img.shields.io/badge/cost-%E2%82%B90-brightgreen)](https://github.com/maticcretic-commits/awesome-ai-automation-projects)
+
+
 100 hand-picked open-source projects to learn AI, automation, and chatbots from — every link verified live.
 
 ## Contents
